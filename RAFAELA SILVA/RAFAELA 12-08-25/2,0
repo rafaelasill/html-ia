@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <meta charset="UTF-8" />
+    <title>title</title>
+
+</head>
+
+
+
+<body>
+    <!-- Calendário harmonioso (HTML) -->
+<aside class="calendar" aria-label="Calendário mensal">
+  <header class="calendar-header">
+    <div class="month">Agosto <span class="year">2025</span></div>
+    <div class="nav-muted">—</div>
+  </header>
+
+  <div class="dow" aria-hidden="true">
+    <div>Dom</div><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div>
+  </div>
+
+  <div class="days">
+    <!-- Exemplo: células com <time datetime="YYYY-MM-DD">dia</time> -->
+    <time datetime="2025-08-01">1</time>
+    <time datetime="2025-08-02">2</time>
+    <time datetime="2025-08-03">3</time>
+    <!-- ... preencha os dias do mês ... -->
+    <time datetime="2025-08-31" class="muted">31</time>
+  </div>
+
+  <footer class="calendar-footer">
+    <small class="muted">Dica: atualize o conteúdo das <time> conforme seu mês.</small>
+  </footer>
+</aside>
+
+</body>
+
+
+
+</html>

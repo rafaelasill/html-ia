@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <title>ola</title>
+
+    <style>
+        div{
+            display: grid;
+            width: 300px;
+           
+        }
+    </style>
+
+
+
+<!-- <style>
+    /* Variáveis de harmonia */
+:root{
+  --bg: #ffffff;
+  --fg: #0b0b0b;
+  --muted: #6f6f6f;
+  --card: #ffffff;
+  --border: #efefef;
+  --accent: #000000;
+  --radius: 14px;
+  --gap: 10px;
+  --pad: 18px;
+  --shadow: 0 8px 30px rgba(11,11,11,0.04);
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Container */
+.calendar{
+  width: 320px;
+  background: var(--card);
+  color: var(--fg);
+  border-radius: var(--radius);
+  padding: var(--pad);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  font-family: var(--font-sans);
+}
+
+/* Cabeçalho simples e equilibrado */
+.calendar-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+.month{
+  font-weight:800;
+  font-size:1.05rem;
+  letter-spacing: -0.02em;
+}
+.year{
+  font-weight:600;
+  color:var(--muted);
+  margin-left:8px;
+  font-size:0.9rem;
+}
+.nav-muted{
+  color:var(--muted);
+  font-weight:700;
+  opacity:0.9;
+}
+
+/* Dias da semana (linha) */
+.dow{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:6px;
+  margin-bottom:8px;
+  color:var(--muted);
+  font-weight:700;
+  font-size:0.78rem;
+  text-align:center;
+}
+
+/* Grade de dias — harmonia com espaços iguais */
+.days{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:8px;
+}
+
+/* Cada dia como bloco quadrado com alinhamento central */
+.days time{
+  display:inline-grid;
+  place-items:center;
+  aspect-ratio:1/1;          /* mantém quadrado */
+  border-radius:10px;
+  padding:6px;
+  font-weight:700;
+  cursor:default;
+  user-select:none;
+  text-decoration:none;
+  color:var(--fg);
+  background:transparent;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+  border:1px solid transparent;
+}
+
+/* Dias fora do mês (se marcar com .muted) ficam sutis */
+.days time.muted{
+  color:var(--muted);
+  font-weight:600;
+  opacity:0.7;
+}
+
+/* Hoje — destaque elegante em preto e branco invertido */
+.days time.today{
+  background:var(--fg);
+  color:var(--card);
+  box-shadow:0 6px 18px rgba(11,11,11,0.08);
+  transform:translateY(-2px);
+}
+
+/* Hover e foco — micro interação para sensação tátil */
+.days time:hover,
+.days time:focus{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 14px 40px rgba(11,11,11,0.07);
+  outline: none;
+  border-color: rgba(11,11,11,0.06);
+}
+
+/* Acessibilidade: estilo de foco visível */
+.days time:focus{
+  box-shadow: 0 0 0 4px rgba(0,0,0,0.06);
+}
+
+/* Rodapé discreto */
+.calendar-footer{
+  margin-top:12px;
+  text-align:center;
+  font-size:0.82rem;
+  color:var(--muted);
+}
+
+/* Responsivo: encolhe com gracejo */
+@media (max-width:420px){
+  .calendar{ width:100%; padding:12px; --pad:12px; }
+  .month{ font-size:1rem; }
+}
+
+</style> -->
+
+</head>
+
+<body>
+
+    
+    <!-- <header>
+        <nav>
+        <h1>Meu primeiro site</h1>
+        <ul>
+            <li>Home</li>
+            <li>Compras</li>
+        </ul>
+        </nav>
+        
+    </header>
+    
+    <main> 
+
+        <section>
+            <h2>Este é meu primeiro site</h2>
+            <p>Primeiro site feito pelos alunos da Infinity SP</p>
+        </section>
+        <aside>
+            <h4>Barra Lateral</h4>
+            <p>Aqui fica um tag aside</p>
+
+        </aside>
+
+    </main> -->
+
+<!-- <nav>
+    <header>
+   <nav>
+    <h1>Rafaela Silva</h1>
+    <ul>
+        <li>Home</li>
+        <li>Produtos</li>
+        <li>Contatos</li>
+    </ul>
+   </nav>
+</header>
+
+<main>
+<section>
+    
+    <h3>Lançamentos
+        <a href="https://infinityschool.eadplataforma.app/lesson/detail/315/6810"></a>
+    </h3>
+    <h3>Preferidos</h3>
+
+    <article>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem optio autem, similique deleniti cum placeat voluptate accusamus officia? Enim dolore ut sequi laborum obcaecati odio iure fuga esse nemo voluptatum?</p>
+        <p><h4></h4></p>
+
+    </article>
+
+         <aside>
+            <h3>Conteúdo Lateral</h3>
+            <ul>
+                <li>Melhores avaliações</li>
+                <li>Blogueiras</li>
+                <li>Dopes</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Comprinhas. Todos os direitos reservados.</p>
+    </footer>
+
+
+</section>
+</main>
+</nav>
+ -->
+
+
+ <!-- Calendário harmonioso (HTML)
+<aside class="calendar" aria-label="Calendário mensal">
+  <header class="calendar-header">
+    <div class="month">Agosto <span class="year">2025</span></div>
+    <div class="nav-muted">—</div>
+  </header>
+
+  <div class="dow" aria-hidden="true">
+    <div>Dom</div><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div>
+  </div>
+
+  <div class="days">
+    <!-- Exemplo: células com <time datetime="YYYY-MM-DD">dia</time> -->
+    <!-- <time datetime="2025-08-01">1</time>
+    <time datetime="2025-08-02">2</time>
+    <time datetime="2025-08-03">3</time>
+    <!-- ... preencha os dias do mês ... -->
+    <!-- <time datetime="2025-08-31" class="muted">31</time>
+  </div>
+
+  <footer class="calendar-footer">
+    <small class="muted">Dica: atualize o conteúdo das <time> conforme seu mês.</small>
+  </footer>
+</aside> --> 
+
+   <header>
+        <nav>
+        <h1>Rafaela Silva</h1>
+        <br>
+    
+        
+        </nav>
+        
+    </header>
+
+<br>
+<form action="/send" method="post">
+    <div>
+        <label for="nickname">Digite seu Nome</label>
+        <input type="text" name="" id="Senha" placeholder="Digite seu nome">
+    </div>
+<br>
+    <div>
+    <label for="Nome de usuário"> Nome de usuario</label>
+    <input type="text" id="Nome de usuario" placeholder="Nome de usuario">
+</div>
+<br>
+<div>
+    <label for="senha"> Passoword</label>
+    <input type="password" id="Senha" placeholder="Passoword">
+</div>
+<br>
+
+<div>
+    <label for="Email">Email</label>
+    <input type="email" id="email" placeholder="Email">
+</div>
+<br>
+<div>
+    <label for="pais">País:</label>
+        <select id="pais" name="pais" required>
+            <option value="">Selecione o país</option>
+            <option value="br">Brasil</option>
+            <option value="pt">Portugal</option>
+            <option value="us">Estados Unidos</option>
+            <option value="es">Espanha</option>
+        </select>
+
+</div>
+<br>
+<div>
+
+    <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem aqui..."></textarea>
+
+</div>
+
+
+
+<button type="submit">enviar</button>
+<button type="reset">redefinir</button>
+
+
+
+</form>
+
+
+
+</body>
+<br>
+<br>
+<br>
+
+
+
+<footer>
+        <p>&copy; 2025. Todos os direitos reservados.</p>
+    </footer>
+
+</html>
